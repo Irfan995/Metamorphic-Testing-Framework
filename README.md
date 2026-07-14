@@ -17,6 +17,10 @@ pipenv install
 ./run_metave.sh
 ```
 
+## Dataset
+
+The dataset(s) used in this project are publicly available at: `https://doi.org/10.5281/zenodo.21267247`
+
 ## Configuring Runs
 
 The recommended entry point is `run_metave.sh`. It exports environment variables
@@ -113,5 +117,27 @@ cluster/             # Clustering results and metrics
 - pandas, numpy, scikit-learn, matplotlib
 
 ---
+
+## Citation
+
+If you use this approach or any metamorphic relations in your research, please cite:
+```
+
+```
+
+If you use techniques such as N-FNE or N-TD used in SeReIn-M, please cite:
+```
+@INPROCEEDINGS{10454867,
+  author={Irfan, Fahim Ahmed and Iqbal, Razib and Siddiqua, Ayesha},
+  booktitle={2024 IEEE 21st Consumer Communications & Networking Conference (CCNC)}, 
+  title={SeReIn-M: Sensor Relationship Inference in Multi-Resident Smart Homes}, 
+  year={2024},
+  volume={},
+  number={},
+  pages={1-6},
+  keywords={Actuators;Time series analysis;Smart homes;Sensor phenomena and characterization;Feature extraction;Object recognition;Data mining;Policy generation;sensor groups;sensor proximity;spectral clustering;time series data},
+  doi={10.1109/CCNC51664.2024.10454867}
+  }
+```
 
 See **[SETUP_GUIDE.md](SETUP_GUIDE.md)** for detailed installation, configuration, and troubleshooting information.
