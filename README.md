@@ -122,6 +122,21 @@ cluster/             # Clustering results and metrics
 
 If you use this approach or any metamorphic relations in your research, please cite:
 ```
+@article{https://doi.org/10.1002/stvr.70029,
+author = {Ahmed Irfan, Fahim and Tanvir, Asif and Rahman Fahad, Abdur and Iqbal, Razib},
+title = {A Metamorphic Testing Framework for Verification and Validation of Unsupervised Sensor Grouping in Smart Spaces via Spectral Clustering},
+journal = {Software Testing, Verification and Reliability},
+volume = {36},
+number = {7},
+pages = {e70029},
+keywords = {adjacency matrix, clustering, metamorphic relation, oracle problem, sensor group, time series data},
+doi = {https://doi.org/10.1002/stvr.70029},
+url = {https://onlinelibrary.wiley.com/doi/abs/10.1002/stvr.70029},
+eprint = {https://onlinelibrary.wiley.com/doi/pdf/10.1002/stvr.70029},
+year = {2026}
+}
+
+
 
 ```
 
